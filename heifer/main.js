@@ -1,4 +1,7 @@
+import { say } from "cowsay";
 import {moo} from "./moo.js";
 
-const name = "NAME";
-console.log(moo(name));
+const name = "there";
+console.log(say({
+    text: moo(name),
+}));
